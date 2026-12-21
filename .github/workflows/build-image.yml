@@ -23,7 +23,7 @@ jobs:
       # NEXT_PUBLIC_* are inlined into the client bundle at build time, so they
       # come from repository *variables* (public values, not secrets).
       - name: Build image
-        uses: docker/build-push-action@v6
+        uses: docker/build-push-action@v7
         with:
           context: .
           load: true
